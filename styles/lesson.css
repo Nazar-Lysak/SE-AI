@@ -1,0 +1,49 @@
+body {
+    padding: 0 40px;
+}
+
+img {
+    display: block;
+}
+
+h2, h3 {
+    margin: 0;
+}
+
+.main-description {
+    width: 250px;
+    height: 250px;
+    background-color: bisque;
+    padding: 20px;    
+    border: solid 10px brown;
+    margin: 30px;
+}
+
+ p {
+    margin: 0;
+    text-align: center;
+ }
+
+.main-title {
+    border: solid 10px brown;
+    background-color: brown;
+    margin: 20px 0;
+    padding: 10px 0;
+}
+
+.text-1 {
+    margin: 20px 0;
+}
+
+.text-2 {
+    margin: 20px 0;
+}
+
+.text3 {
+    margin: 20px 0;
+}
+
+.list-item:nth-child(3n) {
+    border: solid 10px goldenrod;
+}
+
