@@ -2,3 +2,24 @@
   background-color: black;
   color: #fd9222;
 }
+
+.main-logo {
+  font-style: italic;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.main-nav-link {
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.list-socials-link {
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.5;
+}

@@ -1,6 +1,13 @@
 /* #region Base styles */
 @import "./base.css";
 @import "./header.css";
+@import "./hero.css";
+@import "./benefits.css";
+@import "./ingredients.css";
+@import "./made.css";
+@import "./top-sellers.css";
+@import "./feedback.css";
+@import "./footer.css";
 
 
 

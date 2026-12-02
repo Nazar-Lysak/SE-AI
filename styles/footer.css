@@ -1,0 +1,36 @@
+.main-footer {
+  background-color: #1c1a29;
+  color: #fff;
+}
+
+.footer-slogan {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.footer-title {
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 1.5;
+  color: #fff;
+}
+
+.footer-link {
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.footer-label {
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.footer-btn {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.5;
+}
