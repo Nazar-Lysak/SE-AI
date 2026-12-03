@@ -14,6 +14,10 @@
   border-radius: 16px;
   padding: 56px 24px 24px;
   background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 12px;
 }
 
 .feedback-item-title {
@@ -31,6 +35,9 @@
 }
 
 .feedback-btn {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
   font-weight: 500;
   font-size: 12px;
   line-height: 1.5;

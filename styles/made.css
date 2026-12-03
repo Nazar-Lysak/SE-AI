@@ -9,3 +9,33 @@
   font-size: 10px;
   line-height: 1.5;
 }
+
+.made .container {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 32px;
+  row-gap: 24px;
+}
+
+.made-title {
+  flex-basis: 100%;
+}
+
+.made .container > img {
+  flex: 1 1 0;
+  min-width: 0;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.made-subtitle,
+.made-list {
+  flex: 1 1 0;
+}
+
+.made-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}

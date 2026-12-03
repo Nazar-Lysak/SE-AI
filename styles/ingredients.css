@@ -19,6 +19,8 @@
   padding: 28px 24px;
   background-color: #fd9222;
   color: #fff;
+  display: flex;
+  flex-direction: column;
 }
 
 .ingredients-item-title {

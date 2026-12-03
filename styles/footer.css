@@ -34,3 +34,48 @@
   font-size: 12px;
   line-height: 1.5;
 }
+
+.main-footer .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.footer-slogan {
+  max-width: 300px;
+}
+
+.footer-socials,
+.footer-contacts-list,
+.footer-nav-list {
+  display: flex;
+  gap: 8px;
+}
+
+.footer-socials,
+.footer-contacts-list {
+  flex-direction: column;
+}
+
+.footer-nav-list {
+  column-gap: 24px;
+}
+
+.main-footer hr {
+  flex-basis: 100%;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-form {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+}
+
+.footer-input {
+  flex-grow: 1;
+}
