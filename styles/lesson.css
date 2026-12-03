@@ -1,49 +1,41 @@
-body {
-    padding: 0 40px;
-}
 
-img {
-    display: block;
-}
 
-h2, h3 {
-    margin: 0;
-}
-
-.main-description {
-    width: 250px;
-    height: 250px;
-    background-color: bisque;
-    padding: 20px;    
-    border: solid 10px brown;
-    margin: 30px;
-}
-
- p {
-    margin: 0;
+h1 {
     text-align: center;
- }
-
-.main-title {
-    border: solid 10px brown;
-    background-color: brown;
-    margin: 20px 0;
-    padding: 10px 0;
+    font-size: 38px;
+    color: brown;
 }
 
-.text-1 {
-    margin: 20px 0;
+h2 {
+    margin-top: 0;
 }
 
-.text-2 {
-    margin: 20px 0;
+.container {
+    margin: 0 auto;
+    max-width: 1168px;
+    padding: 20px;
 }
 
-.text3 {
-    margin: 20px 0;
+ul {
+    list-style-type: none;
+    padding: 0;
+    border: solid 2px brown;
 }
 
-.list-item:nth-child(3n) {
-    border: solid 10px goldenrod;
+li {
+    /* width: 300px; */
+    padding: 12px 12px 24px;
+    border: solid 2px red;
+    font-size: 20px;
+    line-height: 1.33;
 }
+
+ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 20px;
+}
+
 

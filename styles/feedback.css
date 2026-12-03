@@ -1,3 +1,21 @@
+.feedback-title {
+  margin-bottom: 90px;
+}
+
+.feedback-list {
+  display: flex;
+  column-gap: 28px;
+  margin-bottom: 90px;
+}
+
+.feedback-list-item {
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  width: calc((100% - (28px * 2)) / 3);
+  border-radius: 16px;
+  padding: 56px 24px 24px;
+  background-color: #fff;
+}
+
 .feedback-item-title {
   font-weight: 500;
   font-size: 14px;
@@ -17,3 +35,4 @@
   font-size: 12px;
   line-height: 1.5;
 }
+
