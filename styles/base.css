@@ -37,6 +37,18 @@ a {
   text-decoration: none;
 }
 
+.list-socials-link {
+  display: inline-block;
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 0;
+}
+
+.list-socials-link:hover,
+.list-socials-link:focus {
+  fill: #fd9222;
+}
+
 button {
   font-family: inherit;
   color: currentColor;
