@@ -1,117 +1,125 @@
-# Основи CSS — короткий гайд
+# 📘 Модуль 4.1: Декоративні елементи
 
-Цей файл допоможе закріпити базові CSS-властивості, які часто викликають труднощі.  
+## 🗂 План заняття
 
----
-
-## box-sizing: border-box
-
-### Що робить
-Визначає, **як браузер рахує розміри елемента**.
-
-### Чому це важливо
-За замовчуванням (`content-box`) `padding` і `border` **додаються** до `width` / `height`, через що елементи стають більшими, ніж очікується.  
-`border-box` робить верстку більш передбачуваною.
-
-### Як працює
-- `width` включає: `content + padding + border`
-- Розміри елементів легше контролювати
-- Менше помилок під час верстки макетів
-
-### Рекомендовано
-Застосовувати глобально для всього сайту.
-
-```css
-* {
-  box-sizing: border-box;
-}
-```
+- 🖼 Контентні та декоративні зображення  
+- 🎨 Властивості: `background-color`, `background-image`, `background-repeat`, `background-position`, `background-size`  
+- 🧅 Багатошаровий фон  
+- 🌈 Градієнти: лінійний, радіальний  
+- 🕶 CSS-тіні та властивість `box-shadow`  
+- 📐 Векторна графіка (SVG)  
+- ✏️ Основи SVG-фігур  
+- 🧩 Способи використання SVG  
+- 🧰 Створення та робота з SVG-спрайтом  
+- 🧙‍♀️ Псевдоелементи `::before` та `::after`  
 
 ---
 
-## margin
+## 🖼 Властивість `background-image`
 
-### Що робить
-Відповідає за **зовнішні відступи** між елементами.
+### 🔁 background-repeat
 
-### Важливо памʼятати
-- Margin **не впливає** на розмір елемента
-- Може бути **відʼємним**
-- Вертикальні margin між block-елементами можуть **схлопуватись**
+- `repeat` — повторювати X і Y. Значення за замовчуванням.  
+- `repeat-x` — повторювати тільки X (горизонтально).  
+- `repeat-y` — повторювати тільки Y (вертикально).  
+- `no-repeat` — не повторювати.
 
-```css
-margin: 16px;
-```
+### 📍 background-position
+
+- `x y`  
+- `50% 50%`  
+- `100px 200px`  
+- `right bottom`  
+- `left top`
+
+### 📏 background-size
+
+- `auto auto`  
+- `200px`  
+- `200px 300px`  
+- `cover` — масштабувати, щоб покрити весь елемент  
+- `contain` — масштабувати, щоб вмістити зображення всередину елемента
+
+### 📏 background-origin | background-clip
+
+- `content-box`
+- `border-box`
+- `padding-box`
 
 ---
 
-## padding
+## 🧅 Багатошаровий фон
 
-### Що робить
-Визначає **внутрішні відступи** між контентом і межами елемента.
-
-### Навіщо потрібен
-- Робить контент **читабельнішим**
-- Збільшує **клікабельну зону**
-- При `box-sizing: border-box` **не ламає розміри**
-
-```css
-padding: 20px;
-```
+Приклад:  
+`background-image: url(шлях до зображення 1), url(шлях до зображення 2);`
 
 ---
 
-## display
+## 🌈 Градієнти
 
-### display: inline
-- Елементи розташовуються **в одному рядку**
-- `width` та `height` **не працюють**
-- Вертикальні `margin` і `padding` працюють **обмежено**
+### 🔄 Лінійний градієнт
 
-```css
-span {
-  display: inline;
-}
-```
+Синтаксис:  
+`background-image: linear-gradient(<напрямок>, <колір-1>, <колір-2>, ...)`
 
-## display: block
+Приклад з фоном:  
+`background-image: linear-gradient(to top, rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.4)), url("path_to_image");`
 
-- Елемент займає **всю доступну ширину**
-- Починається з **нового рядка**
-- Працюють `width`, `height`, `margin`, `padding`
+### 🎯 Радіальний градієнт
 
-```css
-div {
-  display: block;
-}
-```
+Приклад:  
+`background-image: radial-gradient(rgba(17, 17, 17, 0.3), rgba(17, 17, 17, 1)), url("path_to_image");`
 
-## container
+---
 
-### Що таке container
-Контейнер — це обгортка, яка:
-- Обмежує ширину контенту
-- Центрує його на сторінці
+## 🧰 background (скорочена форма)
 
-```css
-.container {
-  width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-}
-```
+Приклад:  
+`background: url(шлях до зображення) repeat-x;`
 
-## Підсумок
+---
 
-- `box-sizing: border-box` — робить верстку простішою  
-- `margin` — зовнішні відступи  
-- `padding` — внутрішні відступи  
-- `margin: auto` — центрування block-елементів  
-- `display` — визначає поведінку елемента  
-- `container` — база для макетів  
+## 🕶 Властивість `box-shadow`
 
-> 💡 Якщо щось здається складним — це нормально. З практикою все стане на свої місця.
+Синтаксис:  
+`box-shadow: <x-offset> <y-offset> <blur> <spread> <color>;`
 
+Можна додати `inset` для внутрішньої тіні:  
+`box-shadow: inset <x-offset> <y-offset> <blur> <spread> <color>;`
 
+### 🔳 Багатошарова тінь
+
+Приклад:  
+`box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1), 0px 6px 20px rgba(0, 0, 0, 0.1);`
+
+🔗 Приклади: [getcssscan.com/css-box-shadow-examples](https://getcssscan.com/css-box-shadow-examples)
+
+---
+
+## 📐 Векторна графіка
+
+- Вбудований SVG (`inline`)
+- Властивість `fill` — визначає колір заливки
+- Властивість `stroke` — визначає колір рамок
+
+---
+
+## 🧰 SVG-спрайт
+
+- Генерація через: [icomoon.io/app](https://icomoon.io/app/)
+- Оптимізація SVG: [svgomg.net](https://svgomg.net/)
+
+-   `<svg class="class-name" width="24" height="24">`
+        `<use href="./sprite.svg#icon-instagram"></use>`
+    `</svg>`
+
+---
+
+## 🧙‍♀️ Псевдоелементи
+
+Використання:  
+`.box::before`, `.box::after`, `.box:hover::before`
+
+---
 
 

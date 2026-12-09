@@ -2,6 +2,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 8px 0;
 }
 
 .main-header .main-nav {
@@ -18,6 +19,7 @@
   font-size: 12px;
   line-height: 1.5;
   text-transform: uppercase;
+  padding: 20px 0;
 }
 
 .main-nav-list {
@@ -28,7 +30,7 @@
 
 .main-nav-link {
   display: block;
-  padding: 32px 0;
+  padding: 20px 0;
   font-weight: 500;
   font-size: 10px;
   line-height: 1.5;
@@ -45,8 +47,17 @@
 }
 
 .list-socials-link {
+  display: inline-block;
   font-weight: 400;
   font-size: 10px;
   line-height: 1.5;
+
+  fill: #111;
 }
+
+.list-socials-link:hover,
+.list-socials-link:focus {
+  fill: #fd9222;
+}
+
 
