@@ -12,7 +12,6 @@ ol {
 
 .container {
   border: solid 1px black;
-  max-width: 700px;
   margin: 0 auto;
 }
 
@@ -48,20 +47,20 @@ ol {
   margin: 0 auto;
   color: #fff;
   background-color: #ff0000;
-  border: solid 2px #000;
+  border: solid 2px #ff0000;
   padding: 12px 40px;
   border-radius: 12px;
   cursor: pointer;
+  /* transition-property: background-color, color; */
+  /* transition-duration: 1000ms, 400ms; */
 
-  transition-property: all;
-  transition-duration: 1s;
-  transition-timing-function: 0;
-  transition-delay: 0;
+  /* transition-timing-function: ease; */
+  /* transition-delay: 0, 600ms; */
+  transition: background-color 1250ms, color 1250ms;
 }
 
 .button:hover,
 .button:focus {
   color: #ff0000;
   background-color: #fff;
-  border-color: #ff0000;
 }
