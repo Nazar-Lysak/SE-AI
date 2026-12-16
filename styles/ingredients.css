@@ -1,3 +1,7 @@
+.ingredients {
+  padding-top: 120px;
+}
+
 .ingredients-title {
   margin-bottom: 50px;
 }
@@ -9,7 +13,10 @@
 }
 
 .ingredients-list-item img {
-  margin-bottom: 36px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 212 / 160;
+  object-fit: cover;
 }
 
 .ingredients-list-item {
@@ -21,22 +28,25 @@
   color: #fff;
   display: flex;
   flex-direction: column;
+  row-gap: 36px;
+  overflow: hidden;
 }
 
 .ingredients-item-title {
   font-weight: 600;
   font-size: 14px;
-  line-height: 1.2;
+  line-height: 18px;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
 }
 
 .ingredients-list-item:nth-child(even) {
   background-color: #fff;
-  color: #000;
+  color: #111;
 }
 
 .ingredients-list-item:nth-child(4n + 3) {
-  background-color: #000;
-  border-color: #000;
+  background-color: #1e1823;
+  border-color: #1e1823;
+  color: #fff;
 }
-

@@ -1,5 +1,7 @@
 .benefits {
-  background-color: #1c1a29;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background-color: #1e1823;
 }
 
 .benefits-title {
@@ -8,31 +10,29 @@
 
 .benefits-item-title {
   font-weight: 600;
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: 18px;
+  line-height: 24px;
   color: #fff;
 }
 
 .benefits-item-text {
   font-weight: 400;
-  font-size: 10px;
-  line-height: 1.5;
-  color: #fff;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .benefits-list {
   display: flex;
-  column-gap: 32px;
+  justify-content: center;
+  column-gap: 88px;
 }
 
 .benefits-list-item {
   flex: 1 1 0;
+  max-width: 308px;
   display: flex;
   flex-direction: column;
-  row-gap: 12px;
-}
-
-.benefits-list-item:not(:last-child) {
-  padding-right: 32px;
-  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  row-gap: 18px;
 }

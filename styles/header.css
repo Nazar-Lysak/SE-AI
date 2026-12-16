@@ -1,8 +1,11 @@
+.main-header {
+  padding: 24px 32px;
+}
+
 .main-header .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 8px 0;
 }
 
 .main-header .main-nav {
@@ -15,11 +18,12 @@
   align-items: center;
   column-gap: 4px;
   font-style: italic;
-  font-weight: 600;
-  font-size: 12px;
-  line-height: 1.5;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
-  padding: 20px 0;
+  padding: 10px 0;
 }
 
 .main-nav-list {
@@ -30,10 +34,11 @@
 
 .main-nav-link {
   display: block;
-  padding: 20px 0;
+  padding: 11px 0;
   font-weight: 500;
-  font-size: 10px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
   transition: color 250ms ease-out;
 }
 
@@ -68,27 +73,24 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-weight: 400;
-  font-size: 10px;
+  box-sizing: border-box;
+  height: 40px;
+  width: 40px;
+  padding: 8px;
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  border-radius: 10px;
 
   fill: #111;
 
-  background-color: #fd9222;
-  border-radius: 50%;
-  height: 44px;
-  width: 44px;
-
-  transition: 
-    background-color 350ms ease, 
-    fill 350ms ease,
-    transform 350ms ease;
+  transition:
+    border-color 250ms ease,
+    fill 250ms ease;
 }
 
 .list-socials-link:hover,
 .list-socials-link:focus {
-  background-color: #111;
+  border-color: #fd9222;
   fill: #fd9222;
-  transform: scale(1.1);
 }
 
 
