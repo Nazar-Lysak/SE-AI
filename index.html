@@ -480,5 +480,81 @@
       </div>
     </footer>
     <!-- #endregion footer -->
+  
+    <div class="modal-backdrop">
+
+      <div class="modal">
+        <button class="close-modal">
+          <svg height="24" width="24">
+            <use href="./images/icons/sprite.svg#icon-close"></use>
+          </svg>
+        </button>
+        <p class="modal-title">
+          leave a review About 
+          <span class="accent">our chocolate</span>
+        </p>
+
+        <form>
+          <div class="field-wrapper">
+            <label for="input-name" class="field-label">Name</label>
+
+            <div class="input-wrapper">
+              <input class="field-input" type="text" id="input-name" name="username" required>
+              <svg height="24" width="24" class="field-icon">
+                <use href="./images/icons/sprite.svg#icon-user"></use>
+              </svg>
+            </div>
+          </div>
+
+          <div class="field-wrapper">
+            <label for="input-email" class="field-label">Email</label>
+
+            <div class="input-wrapper">
+
+              <input class="field-input" type="email" id="input-email" name="useremail" required>
+              <svg height="24" width="24" class="field-icon">
+                <use href="./images/icons/sprite.svg#icon-email"></use>
+              </svg>
+
+            </div>
+          </div>
+
+          <div class="field-wrapper">
+            <label for="input-phone" class="field-label">Phone number</label>
+
+            <div class="input-wrapper">
+              <input class="field-input" type="tel" id="input-phone" name="userphone" required>
+              <svg height="24" width="24" class="field-icon">
+                <use href="./images/icons/sprite.svg#icon-phone"></use>
+              </svg>
+            </div>
+          </div>
+
+          <div class="field-label">
+            <label for="input-comment" class="field-label">Comment</label>
+            <textarea id="input-comment" class="field-textarea" name="usercomment" placeholder="Enter text"></textarea>
+          </div>
+
+          <div>
+            <input type="checkbox" id="privacy-policy" name="privacy" class="checkbox visually-hidden">
+
+            <label for="privacy-policy" class="label-checkbox">
+              <span class="custom-checkbox">
+                <svg height="10" width="10" class="icon-checkbox">
+                  <use href="./images/icons/sprite.svg#icon-checkbox"></use>
+                </svg>
+              </span>
+              I accept the terms and conditions of the 
+              <a href="" target="_blank" class="accent">Privacy Policy</a>
+            </label>
+
+
+          </div>
+
+          <button type="submit">Send</button>
+        </form>
+      </div>
+
+    </div>
   </body>
 </html>
