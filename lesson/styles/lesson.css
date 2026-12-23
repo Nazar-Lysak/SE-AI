@@ -32,163 +32,63 @@ ul {
   overflow: hidden;
 }
 
-/* .container-adaptive {
-  width: 320px;
-  min-height: 300px;
-  margin: auto;
-  padding: 15px;
-  margin-bottom: 20px;
-  background-color: #009688;
-}
-
-.container-adaptive .box {
-  height: 100px;
-  width: 290px;
+.section-wrapper {
+  max-width: 375px;
+  min-height: 400px;
   margin: 0 auto;
-  background-color: #424242;
+  padding: 0 15px;
+  border-radius: 12px;
+  background-color: rgba(30, 30, 30, 0.5);
+
+  background-image:
+    linear-gradient(rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.4)),
+    url('../image/hero-m.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
-.container-responsive {
-  min-width: 320px;
-  max-width: 1000px;
-  min-height: 300px;
-  margin: auto;
-  padding: 15px;
-  background-color: #ffc107;
-}
-
-.container-responsive .box {
-  height: 100px;
-  background-color: #ff4081;
-}
-
-@media (max-width: 767px) {
-  .container-adaptive .box:not(:last-child),
-  .container-responsive .box:not(:last-child) {
-    margin-bottom: 20px;
+@media screen and (min-resolution: 192dpi) {
+  .section-wrapper {
+    background-image:
+    linear-gradient(rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.4)),
+    url('../image/hero-m@2x.jpg');
   }
-}
-
-@media (min-width: 480px) {
-  .container-adaptive {
-    width: 480px;
-  }
-  
-  .container-adaptive .box {
-    width: 450px;
-  }
-}
-
-@media (min-width: 768px) {
-  .container-adaptive {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 768px;
-  }
-
-  .container-adaptive .box:not(:last-child) {
-    margin-right: 20px;
-  }
-
-  .container-responsive {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  .container-responsive .box {
-    flex-basis: 32%;
-  }
-}
-
-@media (min-width: 1024px) {
-  .container-adaptive {
-    width: 1000px;
-  }
-} */
-
-/* AND - TABLET ONLY */
-/* @media screen and (min-width: 400px) and (max-width: 800px) {
-  body {
-    background-color: aqua;
-  }
-} */
-
-/* OR - MOBILE & DESKTOP */
-
-/* @media screen and (max-width:767px), screen and (min-width: 1200px) {
-  body {
-    background-color: red;
-  }
-} */
-
-/* @media print {
-  body {
-    background-color: tomato;
-  }
-} */
-
-
-
-
-.container{
-  max-width: 320px;
-  padding: 0 16px;
-  margin: 0 auto;
-  border: solid 1px red;
-}
-
-.list {
-  display: flex;
-  flex-direction: column;
-  row-gap: 72px;
-}
-
-.img-wrap {
-  display: none;
-}
-
-.subtitle {
-  margin-bottom: 8px;
-  text-align: center;
 }
 
 @media screen and (min-width: 768px) {
-  .container {
+  .section-wrapper {
     max-width: 768px;
+    background-image:
+    linear-gradient(rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.4)),
+    url('../image/hero-t.jpg');
   }
 
-  .subtitle {
-    text-align: start;
-  }
-
-  .list {
-    flex-direction: row;
-    flex-wrap: wrap;
-    column-gap: 24px;
-  }
-
-  .list-item {
-    width: calc((100% - 24px) / 2);
+  @media screen and (min-resolution: 192dpi) {
+    .section-wrapper {
+      background-image:
+      linear-gradient(rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.4)),
+      url('../image/hero-t@2x.jpg');
+    }
   }
 }
 
-@media screen and (min-width: 1158px) {
-  .container {
-    max-width: 1158px;
+@media screen and (min-width: 1200px) {
+  .section-wrapper {
+    max-width: 1200px;
+    background-image:
+    linear-gradient(rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.4)),
+    url('../image/hero.jpg');
   }
 
-  .img-wrap {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 8px;
-    background-color: rgb(178, 178, 178);
-    height: 112px;
-  }
-
-  .list-item {
-    width: calc((100% - (24px * 3)) / 4);
+  @media screen and (min-resolution: 192dpi) {
+    .section-wrapper {
+      background-image:
+      linear-gradient(rgba(17, 17, 17, 0.4), rgba(17, 17, 17, 0.4)),
+      url('../image/hero@2x.jpg');
+    }
   }
 }
+
+
+

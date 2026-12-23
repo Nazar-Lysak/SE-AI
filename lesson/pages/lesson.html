@@ -10,71 +10,37 @@
     />
 
     <link rel="stylesheet" href="../styles/lesson.css" />
-    <title>Lesson 6.1</title>
+    <title>Lesson 6.2</title>
   </head>
   <body class="wrapper">
-    <h1>Title</h1>
-    <!-- <div class="container-adaptive">
-      <div class="box"></div>
-      <div class="box"></div>
-      <div class="box"></div>
-    </div>
+    <!-- <section class="section-wrapper"></section>
 
-    <div class="container-responsive">
-      <div class="box"></div>
-      <div class="box"></div>
-      <div class="box"></div>
-    </div> -->
+    <img 
+      src="../image/wellcome-popup-mob.jpg"
+      srcset="../image/wellcome-popup-mob@2x.jpg 2x"
+      alt="альт текст"
+    > -->
 
+    <picture>
+      <source
+        srcset="../image/hero.jpg, ../image/hero@2x.jpg 2x"
+        media="(min-width: 1158px)"
+      >
+      
+      <source
+        srcset="../image/hero-t.jpg, ../image/hero-t@2x.jpg 2x"
+        media="(min-width: 768px)"
+      >
 
-    <section class="container">
-      <h2 class="visually-hidden">
-        benefits
-      </h2>
-      <ul class="list">
-        <li class="list-item">
-          <div class="img-wrap"></div>
-          <h3 class="subtitle">
-            Strategy
-          </h3>
-          <p class="desctiption">
-            Our goal is to identify the business problem to walk away with the perfect and creative solution. 
-          </p>
+      <source
+        srcset="../image/hero-m.jpg, ../image/hero-m@2x.jpg 2x"
+        media="(max-width: 767px)"
+      >
 
-        </li>
-        <li class="list-item">
-          <div class="img-wrap"></div>
-          <h3 class="subtitle">
-            Punctuality
-          </h3>
-          <p class="desctiption">
-            Bring the key message to the brand's audience for the best price within the shortest possible time.
-          </p>
+      <img src="../image/hero-m.jpg" alt="text">
+    </picture>
 
-        </li>
-        <li class="list-item">
-          <div class="img-wrap"></div>
-          <h3 class="subtitle">
-            Diligence
-          </h3>
-          <p class="desctiption">
-            Research and confirm brands with the strongest digital growth opportunities and minimize risk.
-          </p>
-
-        </li>
-        <li class="list-item">
-          <div class="img-wrap"></div>
-          <h3 class="subtitle">
-            Technologies
-          </h3>
-          <p class="desctiption">
-            Design practice focused on digital experiences. We bring forth a deep passion for problem-solving.
-          </p>
-
-        </li>
-      </ul>
-    </section>
-
+    
 
   </body>
 </html>
